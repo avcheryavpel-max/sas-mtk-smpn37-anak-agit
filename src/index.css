@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.svg-label {
+  paint-order: stroke;
+  stroke: #f8fafc;
+  stroke-width: 4.5px;
+  stroke-linejoin: round;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek horizontal scrollbar for the 50-question navigator */
+.nav-scroller::-webkit-scrollbar {
+  height: 6px;
+}
+
+.nav-scroller::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 9999px;
+}
+
+.nav-scroller::-webkit-scrollbar-thumb {
+  background: #99f6e4;
+  border-radius: 9999px;
+}
+
+.nav-scroller::-webkit-scrollbar-thumb:hover {
+  background: #14b8a6;
+}
+
+/* Ensure KaTeX never overflows narrow 300px mobile screens */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  max-width: 100%;
+}
+
+.katex {
+  font-size: 1.03em;
+}

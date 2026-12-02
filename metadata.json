@@ -1,0 +1,8 @@
+{
+  "name": "Latihan Sumatif Akhir Semester Matematika Kelas IX - SMP Negeri 37 Batam",
+  "description": "Platform latihan interaktif Sumatif Akhir Semester Matematika Kelas IX SMP Negeri 37 Batam dengan 50 soal HOTS berbasis kisi-kisi, stimulus visual presisi, pembahasan sistematis, dan narator suara MR JO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
